@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обучение: STUDIO DIAS</title>
+<meta name="description" content="73 учебные работы по безопасности, оборудованию, операционным системам и данным, а также проекты в Figma и Blender.">
+<meta name="theme-color" content="#F2EEE6">
+<meta property="og:title" content="Обучение: STUDIO DIAS">
+<meta property="og:description" content="73 учебные работы по безопасности, оборудованию, операционным системам и данным, а также проекты в Figma и Blender.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/projects/arka-front.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/cormorant-garamond-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/config.js" defer></script>
+<script src="data/tasks.js" defer></script>
+<script src="data/project-tasks.js" defer></script>
+<script src="js/education.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="logo" href="index.html" aria-label="STUDIO DIAS, на главную">STUDIO <i>DIAS</i></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"></button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="projects.html">Проекты</a>
+        <a href="about.html">Обо мне</a>
+        <a href="education.html" aria-current="page">Обучение</a>
+        <a href="contact.html">Контакты</a>
+    </nav>
+    <span class="open">Открыт к сотрудничеству</span>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap top edu__h"><div class="grid">
+  <h1>Обучение</h1>
+  <p class="lead">Мой путь от устройства компьютера до собственных макетов и 3D-сцен. Откройте любое задание, чтобы прочитать полный ответ.</p>
+  <p class="edu__n"><b>73</b><span>задания с ответами</span></p>
+</div></section>
+<section class="wrap" style="padding-bottom:var(--space)" aria-label="Задания">
+  <div class="way" role="group" aria-label="Темы обучения"><button type="button" data-cat="all" data-name="Все темы" aria-pressed="true"><b>78</b>Все темы</button><button type="button" data-cat="safety" data-name="Безопасность труда" aria-pressed="false"><b>9</b>Безопасность труда</button><button type="button" data-cat="hardware" data-name="Компьютерное оборудование" aria-pressed="false"><b>15</b>Компьютерное оборудование</button><button type="button" data-cat="os" data-name="Операционные системы и ПО" aria-pressed="false"><b>33</b>Операционные системы и ПО</button><button type="button" data-cat="security" data-name="Информационная безопасность" aria-pressed="false"><b>5</b>Информационная безопасность</button><button type="button" data-cat="info" data-name="Работа с информацией" aria-pressed="false"><b>7</b>Работа с информацией</button><button type="button" data-cat="practice" data-name="Практические задания" aria-pressed="false"><b>4</b>Практические задания</button><button type="button" data-cat="figma" data-name="Figma" aria-pressed="false"><b>3</b>Figma</button><button type="button" data-cat="blender" data-name="Blender" aria-pressed="false"><b>2</b>Blender</button></div>
+  <div class="find"><label class="sr" for="q">Поиск по заданиям</label><input id="q" type="search" placeholder="Найти задание" autocomplete="off"><output id="found" for="q"></output></div>
+  <ul class="tasks"></ul>
+  <div class="none" hidden><p>По этому запросу ничего нет</p><button class="link" type="button"><span>Сбросить поиск</span></button></div>
+  <div class="more" hidden><button class="btn btn--line" type="button">Показать все</button></div>
+  <noscript><p class="none">Чтобы открыть задания, включите JavaScript.</p></noscript>
+</section>
+<dialog class="sheet" aria-labelledby="t-title">
+  <div class="sheet__h"><span id="t-cat" class="soft"></span><button class="x" type="button" aria-label="Закрыть"></button></div>
+  <div class="sheet__b">
+    <h2 id="t-title"></h2><p class="lead sheet__d" id="t-desc"></p>
+    <dl class="sheet__m"><div><dt>Результат</dt><dd id="t-kind"></dd></div><div><dt>Инструменты</dt><dd id="t-tools"></dd></div></dl>
+    <div class="ans"></div>
+    <div class="sheet__f"><button class="link" type="button" id="t-prev"><svg class="ar ar--back" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg><span>Предыдущее</span></button><button class="link" type="button" id="t-next"><span>Следующее</span><svg class="ar" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button></div>
+  </div>
+</dialog>
+</main>
+<footer class="foot stone">
+  <div class="wrap">
+    <div class="foot__in">
+      <nav class="foot__n" aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="projects.html">Проекты</a><a href="about.html">Обо мне</a><a href="education.html">Обучение</a><a href="skills.html">Навыки</a><a href="contact.html">Контакты</a></nav>
+      <p>Диас Ильясов, 2026</p>
+    </div>
+  </div>
+  <p class="carve" aria-hidden="true">STUDIO DIAS</p>
+</footer>
+<button class="up" type="button" aria-label="Наверх"><svg class="ar" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+</body>
+</html>

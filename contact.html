@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакты: STUDIO DIAS</title>
+<meta name="description" content="Напишите Диасу: учебный проект, вопрос или отзыв о портфолио.">
+<meta name="theme-color" content="#F2EEE6">
+<meta property="og:title" content="Контакты: STUDIO DIAS">
+<meta property="og:description" content="Напишите Диасу: учебный проект, вопрос или отзыв о портфолио.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/projects/arka-front.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/cormorant-garamond-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/config.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="logo" href="index.html" aria-label="STUDIO DIAS, на главную">STUDIO <i>DIAS</i></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"></button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="projects.html">Проекты</a>
+        <a href="about.html">Обо мне</a>
+        <a href="education.html">Обучение</a>
+        <a href="contact.html" aria-current="page">Контакты</a>
+    </nav>
+    <span class="open">Открыт к сотрудничеству</span>
+  </div>
+</header>
+<main id="main">
+
+<section class="ct">
+  <div class="ct__ph"><div class="ph"><img src="assets/images/white-arches.webp" srcset="assets/images/white-arches-800.webp 800w, assets/images/white-arches.webp 1216w" sizes="(max-width:860px) 100vw, 1100px" width="1216" height="802" alt="Белые стены с арками в розовом закатном свете и оливковый сад" fetchpriority="high"></div></div>
+  <div class="ct__tx">
+    <h1>Давайте создадим <span class="nb">что-нибудь</span> интересное</h1>
+    <p class="lead">Расскажите об идее, предложите совместный учебный проект или оставьте отзыв о работах.</p>
+    <div class="ct__links" hidden></div>
+    <form class="f" novalidate>
+      <div class="f__i "><label for="name">Имя</label><input id="name" name="name" type="text" autocomplete="name" aria-describedby="e-name" required><p class="f__e" id="e-name" role="alert"></p></div><div class="f__i "><label for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="e-email" required><p class="f__e" id="e-email" role="alert"></p></div><div class="f__i f__w"><label for="message">Сообщение</label><textarea id="message" name="message" aria-describedby="e-message" required></textarea><p class="f__e" id="e-message" role="alert"></p></div>
+      <div class="f__s"><button class="btn" type="submit">Отправить сообщение</button><div class="f__r" role="status" hidden></div></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot stone">
+  <div class="wrap">
+    <div class="foot__in">
+      <nav class="foot__n" aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="projects.html">Проекты</a><a href="about.html">Обо мне</a><a href="education.html">Обучение</a><a href="skills.html">Навыки</a><a href="contact.html">Контакты</a></nav>
+      <p>Диас Ильясов, 2026</p>
+    </div>
+  </div>
+  <p class="carve" aria-hidden="true">STUDIO DIAS</p>
+</footer>
+<button class="up" type="button" aria-label="Наверх"><svg class="ar" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+</body>
+</html>

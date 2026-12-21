@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проекты: STUDIO DIAS</title>
+<meta name="description" content="Сайты в Figma, 3D-сцены в Blender и архив учебных работ Диаса Ильясова.">
+<meta name="theme-color" content="#F2EEE6">
+<meta property="og:title" content="Проекты: STUDIO DIAS">
+<meta property="og:description" content="Сайты в Figma, 3D-сцены в Blender и архив учебных работ Диаса Ильясова.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/projects/arka-front.webp">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/cormorant-garamond-cyrillic-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="js/config.js" defer></script>
+<script src="js/projects.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="logo" href="index.html" aria-label="STUDIO DIAS, на главную">STUDIO <i>DIAS</i></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"></button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+        <a href="index.html">Главная</a>
+        <a href="projects.html" aria-current="page">Проекты</a>
+        <a href="about.html">Обо мне</a>
+        <a href="education.html">Обучение</a>
+        <a href="contact.html">Контакты</a>
+    </nav>
+    <span class="open">Открыт к сотрудничеству</span>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap top">
+  <h1>Проекты</h1>
+  <p class="lead">Учебные концепты и творческие эксперименты. Откройте любой, чтобы увидеть процесс и все экраны.</p>
+</section>
+<section class="wrap" aria-label="Галерея проектов">
+  <div class="filters" role="group" aria-label="Категории">
+    <button type="button" data-cat="all" aria-pressed="true">Все проекты</button>
+    <button type="button" data-cat="figma" aria-pressed="false">Figma<sup>3</sup></button>
+    <button type="button" data-cat="blender" aria-pressed="false">Blender<sup>2</sup></button>
+    <button type="button" data-cat="web" aria-pressed="false">Веб-дизайн<sup>3</sup></button>
+    <button type="button" data-cat="study" aria-pressed="false">Учебные работы<sup>73</sup></button>
+  </div>
+  <p class="sr" id="count" role="status"></p>
+  <ul class="grid works" data-view="all">
+    <li class="w1" data-cat="blender"><a class="card" href="projects/arka.html" data-tip="Смотреть проект">
+        <div class="ph"><img src="assets/projects/arka-front.webp" srcset="assets/projects/arka-front-800.webp 800w, assets/projects/arka-front.webp 1500w" sizes="60vw" width="1500" height="1470" alt="Рендер арки «Мәңгілік Ел»: известняковый фасад, бронзовые статуи в нишах и кессонный свод" fetchpriority="high"></div>
+        <div class="card__row"><h3>Арка «Мәңгілік Ел»</h3><span class="card__cat">Blender, 2026</span></div>
+        <p>Триумфальная арка и площадь вокруг неё: резьба, бронзовые статуи, свод и целый городской квартал.</p>
+      </a></li>
+    <li class="w2" data-cat="figma web"><a class="card" href="projects/vera.html" data-tip="Смотреть проект">
+        <div class="ph"><img src="assets/projects/vera-cover.webp" width="526" height="697" alt="Кадр из макета VÉRA: девушка в льняном костюме у каменной стены" fetchpriority="high"></div>
+        <div class="card__row"><h3>VÉRA</h3><span class="card__cat">Figma, веб-дизайн, 2026</span></div>
+        <p>Интернет-магазин одежды в природных оттенках, где первое слово за фотографией.</p>
+      </a></li>
+    <li class="w3" data-cat="blender"><a class="card" href="projects/komnata.html" data-tip="Смотреть проект">
+        <div class="ph"><img src="assets/projects/room-render.webp" width="780" height="439" alt="Рендер комнаты: стол с монитором, синее кресло и стена из деревянных реек" loading="lazy" decoding="async"></div>
+        <div class="card__row"><h3>Комната</h3><span class="card__cat">Blender, 2026</span></div>
+        <p>Рабочая комната с синими стенами, рейками и дневным светом из окна.</p>
+      </a></li>
+    <li class="w4" data-cat="figma web"><a class="card" href="projects/real-madrid.html" data-tip="Смотреть проект">
+        <div class="ph"><img src="assets/projects/real-madrid-home.webp" srcset="assets/projects/real-madrid-home-800.webp 800w, assets/projects/real-madrid-home.webp 1437w" sizes="60vw" width="1437" height="943" alt="Главный экран концепта сайта Real Madrid с заголовком Greatness never rests" loading="lazy" decoding="async"></div>
+        <div class="card__row"><h3>Real Madrid</h3><span class="card__cat">Figma, веб-дизайн, 2026</span></div>
+        <p>Концепт сайта футбольного клуба: вечерний стадион, крупный шрифт и золотой акцент.</p>
+      </a></li>
+    <li class="w5" data-cat="figma web"><a class="card" href="projects/teplyy-dom.html" data-tip="Смотреть проект">
+        <div class="ph"><img src="assets/projects/teplyy-dom-home.webp" srcset="assets/projects/teplyy-dom-home-800.webp 800w, assets/projects/teplyy-dom-home.webp 1782w" sizes="60vw" width="1782" height="1169" alt="Главный экран сайта приюта «Тёплый дом» с собакой в арочной рамке" loading="lazy" decoding="async"></div>
+        <div class="card__row"><h3>Тёплый дом</h3><span class="card__cat">Figma, веб-дизайн, 2026</span></div>
+        <p>Сайт приюта, который помогает животным встретить своих людей.</p>
+      </a></li>
+    <li class="w6" data-cat="study"><a class="card" href="education.html" data-tip="Открыть архив">
+        <div class="ph stone"><span class="arch__n">73</span><span class="arch__l"><span>Компьютерное оборудование</span><span>Операционные системы и ПО</span><span>Информационная безопасность</span><span>Работа с информацией</span></span></div>
+        <div class="card__row"><h3>Архив заданий</h3><span class="card__cat">Учебные работы, 2026</span></div>
+        <p>Задания по темам с полными ответами: таблицы, алгоритмы и инструкции.</p>
+      </a></li>
+  </ul>
+</section>
+</main>
+<footer class="foot stone">
+  <div class="wrap">
+    <div class="foot__in">
+      <nav class="foot__n" aria-label="Разделы сайта"><a href="index.html">Главная</a><a href="projects.html">Проекты</a><a href="about.html">Обо мне</a><a href="education.html">Обучение</a><a href="skills.html">Навыки</a><a href="contact.html">Контакты</a></nav>
+      <p>Диас Ильясов, 2026</p>
+    </div>
+  </div>
+  <p class="carve" aria-hidden="true">STUDIO DIAS</p>
+</footer>
+<button class="up" type="button" aria-label="Наверх"><svg class="ar" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4"/></svg></button>
+</body>
+</html>
