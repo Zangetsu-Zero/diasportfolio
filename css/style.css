@@ -1,6 +1,6 @@
 /* STUDIO DIAS: общая визуальная система сайта
    1. Шрифты и переменные  2. База  3. Шапка и меню  4. Типовые элементы
-   5. Главная  6. Проекты  7. Страница проекта  8. Обо мне  9. Обучение
+   5. Главная  6. Проекты  7. Страница проекта, Canva  8. Обо мне  9. Обучение
    10. Навыки  11. Контакты  12. Подвал  13. Окна  14. Движение  15. Телефон */
 
 /* 1. Шрифты и переменные -------------------------------------------------- */
@@ -175,6 +175,10 @@ a:hover>.ar,button:hover>.ar{transform:translateX(5px)}
 .works[data-view=all]>.w4{grid-column:6/13}
 .works[data-view=all]>.w5{grid-column:2/8}
 .works[data-view=all]>.w6{grid-column:8/13;align-self:end}
+.works[data-view=all]>.w7{grid-column:9/13;align-self:end}.works[data-view=all]>.w7 .ph{aspect-ratio:4/4.8}
+.works[data-view=all]>.w8{grid-column:1/8}
+.ph--whole{padding:clamp(18px,2vw,32px)}
+.ph--whole img{object-fit:contain!important}
 .works>.w6 .ph{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,2.6vw,40px);aspect-ratio:auto;min-height:clamp(300px,30vw,440px)}
 .arch__n{font:500 clamp(5rem,10vw,10rem)/.8 var(--serif);letter-spacing:-.04em}
 .arch__l{font-size:1rem;font-weight:500;display:grid;gap:4px}
@@ -227,6 +231,20 @@ figcaption{margin-top:12px;font-size:.94rem;color:var(--muted-text)}
 .next a:last-child{justify-items:end;text-align:right;border-left:1px solid var(--line)}
 .next a:hover{color:var(--terra-text)}
 .next b{font:500 clamp(1.7rem,3.4vw,3.4rem)/1.05 var(--serif);letter-spacing:-.018em}
+
+/* 7а. Canva ------------------------------------------------------------------ */
+.cv__nav{display:flex;flex-wrap:wrap;gap:4px 32px;margin-top:20px}
+.cv{padding-bottom:var(--space)}
+.cv__h{border-top:1px solid var(--line-strong);padding-top:clamp(28px,3vw,48px);margin-bottom:clamp(36px,4.5vw,72px);align-items:end}
+.cv__h h2{grid-column:1/8}
+.cv__h .lead{grid-column:8/13}
+.cv__b{padding-top:clamp(40px,5vw,80px);align-items:start}
+.cv__l{grid-column:1/8}.cv__r{grid-column:8/13}
+.cv__b--flip .cv__r{grid-column:1/6}.cv__b--flip .cv__l{grid-column:7/13}
+.cv__r video{display:block;width:100%;height:auto;background:var(--sand)}
+.cv__t{max-width:36em}
+.cv figure+.cv__t{margin-top:clamp(36px,4vw,64px)}
+.cv__t h3+p{margin-top:12px}.cv__t p+h3{margin-top:36px}
 
 /* 8. Обо мне ----------------------------------------------------------------- */
 .ab__h{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:end}
@@ -416,7 +434,7 @@ dialog::backdrop{background:rgba(41,42,37,.62)}
   .hero__text h1{font-size:clamp(2.7rem,12.4vw,4.6rem);margin-top:14px}
   .side{left:-19px;bottom:0;font-size:.66rem}
   .hero__act .btn{width:100%}
-  .intro h2,.intro__who,.ways h3,.ways p,.feat>*,.me__ph,.me__tx,.works>li,.case__lead,.case__act,.txt>h2,.txt__b,.shots figure,.ab__h h1,.ab__h .lead,.bio h2,.bio__t,.bio__f,.insp__l,.insp__v,.edu__h h1,.edu__h .lead,.edu__n,.sk h2,.sk__l{grid-column:1/-1!important;grid-row:auto!important}
+  .intro h2,.intro__who,.ways h3,.ways p,.feat>*,.me__ph,.me__tx,.works>li,.case__lead,.case__act,.txt>h2,.txt__b,.shots figure,.ab__h h1,.ab__h .lead,.bio h2,.bio__t,.bio__f,.insp__l,.insp__v,.edu__h h1,.edu__h .lead,.edu__n,.sk h2,.sk__l,.cv__h h2,.cv__h .lead,.cv__l,.cv__r{grid-column:1/-1!important;grid-row:auto!important}
   .ways p{margin-top:8px}
   .bar{flex-direction:column;align-items:flex-start;gap:12px}
   .feat>:nth-child(1) .ph{aspect-ratio:1/1.05;margin-inline:calc(var(--pad)*-1)}
@@ -433,6 +451,9 @@ dialog::backdrop{background:rgba(41,42,37,.62)}
   .works[data-view=all]>li .ph{aspect-ratio:4/3}
   .works[data-view=all]>.w1 .ph{aspect-ratio:1/1.05}
   .works[data-view=all]>.w6 .ph,.works>.w6 .ph{aspect-ratio:auto}
+  .works>.w7 .ph{aspect-ratio:4/4.8!important}
+  .cv__h .lead{margin-top:20px}
+  .cv__b{row-gap:48px}
   .case__act{justify-content:flex-start;margin-top:28px}
   .case__act .btn{flex:1 1 100%}
   .case__cover--bleed .ph{height:108vw}
